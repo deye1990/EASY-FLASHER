@@ -1,0 +1,6 @@
+{
+  "name": "示例-闪灯",
+  "chip": "",
+  "expect": ["hello flasher"],
+  "note": "校验工具用，会覆盖板子的 main.py"
+}
